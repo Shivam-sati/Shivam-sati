@@ -1,8 +1,3 @@
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:020617&height=230&section=header&text=Shiv%20%7C%20Backend%20Engineer&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-</p>
-
 # 💫 About Me:
 ## 👋 Hi, I'm Shiv<br><br>🔭 **I’m currently working on**  <br>- Backend development using **Java (Spring Boot)** and **Python**  <br>- Building REST APIs, authentication flows, and database-driven applications  <br>- Projects involving **PostgreSQL, MongoDB, Docker**, and basic system design<br><br>👯 **I’m looking to collaborate on**  <br>- Backend-heavy projects (Spring Boot, Django, Flask)  <br>- Scalable API design and microservices  <br>- Open-source tools related to developer productivity or education<br><br>🤝 **I’m looking for help with**  <br>- Advanced system design (scalability, caching, load balancing)  <br>- Writing production-grade, clean, and testable backend code  <br>- Improving CI/CD pipelines and cloud deployment workflows<br><br>🌱 **I’m currently learning**  <br>- System Design (HLD & LLD)  <br>- Data Structures & Algorithms for interviews  <br>- Docker, Kubernetes basics, and backend performance optimization<br><br>💬 **Ask me about**  <br>- Java, Spring Boot, REST APIs  <br>- Backend project structuring  <br>- DSA problem-solving strategies  <br>- Git, GitHub workflows, and version control best practices<br><br>⚡ **Fun fact**  <br>- I enjoy breaking complex systems just to understand how to build them better 😄<br>
 
