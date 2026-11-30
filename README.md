@@ -1,15 +1,132 @@
-# 💫 About Me:
-## 👋 Hi, I'm Shiv<br><br>🔭 **I’m currently working on**  <br>- Backend development using **Java (Spring Boot)** and **Python**  <br>- Building REST APIs, authentication flows, and database-driven applications  <br>- Projects involving **PostgreSQL, MongoDB, Docker**, and basic system design<br><br>👯 **I’m looking to collaborate on**  <br>- Backend-heavy projects (Spring Boot, Django, Flask)  <br>- Scalable API design and microservices  <br>- Open-source tools related to developer productivity or education<br><br>🤝 **I’m looking for help with**  <br>- Advanced system design (scalability, caching, load balancing)  <br>- Writing production-grade, clean, and testable backend code  <br>- Improving CI/CD pipelines and cloud deployment workflows<br><br>🌱 **I’m currently learning**  <br>- System Design (HLD & LLD)  <br>- Data Structures & Algorithms for interviews  <br>- Docker, Kubernetes basics, and backend performance optimization<br><br>💬 **Ask me about**  <br>- Java, Spring Boot, REST APIs  <br>- Backend project structuring  <br>- DSA problem-solving strategies  <br>- Git, GitHub workflows, and version control best practices<br><br>⚡ **Fun fact**  <br>- I enjoy breaking complex systems just to understand how to build them better 😄<br>
+# Hi, I'm Shiv 👋
 
+### Software Engineer | Backend & Systems
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shivam-sati&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shivam-sati&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-sati&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+I enjoy building backend systems and understanding what happens beneath the application layer — from APIs and databases to Linux, networking, containers, and system architecture.
+
+My primary development experience is with **Java and Python**, with a growing focus on **Linux, open-source software, and scalable backend systems**.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Shivam-sati&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 🔧 Technologies
+
+**Languages**
+
+Java · Python · C++ · JavaScript · SQL
+
+**Backend**
+
+Spring Boot · FastAPI · Flask · REST APIs · Authentication · Microservices
+
+**Databases**
+
+PostgreSQL · MongoDB · Redis
+
+**Systems & Infrastructure**
+
+Linux · Docker · Kubernetes · Git · CI/CD
+
+**Frontend**
+
+React · HTML · CSS
+
+**Build & Tooling**
+
+Maven · Gradle · GitHub
+
+---
+
+## 🚀 What I'm Working On
+
+- Building maintainable backend services with **Java and Python**
+- Designing REST APIs and authentication flows
+- Working with **PostgreSQL and Redis**
+- Improving my understanding of **Linux systems and networking**
+- Exploring scalable system architecture and distributed systems
+- Writing cleaner, testable, and maintainable code
+- Learning from and contributing to **open-source software**
+
+---
+
+## 🧠 Currently Learning
+
+**System Design**
+- Scalability and reliability
+- Caching
+- Distributed systems
+- Concurrency
+- Service communication
+
+**Linux & Systems**
+- Linux internals
+- Networking fundamentals
+- Processes and system resources
+- Containers and orchestration
+
+**Software Engineering**
+- Production-quality Python
+- Testing and observability
+- Clean architecture
+- Open-source development practices
+
+---
+
+## ⚙️ Engineering Interests
+
+I'm particularly interested in the boundary between **application software and the systems it runs on**.
+
+```text
+Application
+    ↓
+APIs & Services
+    ↓
+Databases & Caching
+    ↓
+Processes & Networking
+    ↓
+Operating System
+    ↓
+Infrastructure
+```
+
+I like understanding **why** systems are designed the way they are, where they can fail, and how they can be made more reliable.
+
+---
+
+## 🌱 Open Source
+
+I'm interested in contributing to projects involving:
+
+- Linux and system software
+- Developer tooling
+- Backend infrastructure
+- APIs and distributed systems
+- Developer productivity
+- Open-source education
+
+I learn best by **reading real code, understanding existing systems, fixing real problems, and contributing improvements upstream.**
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shivam-sati&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-sati&layout=compact&theme=transparent&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shivam-sati&theme=transparent&hide_border=true" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in conversations around **backend engineering, Linux, open source, systems, and software architecture**.
+
+<p align="center">
+  <i>Build it. Understand it. Improve it.</i>
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
