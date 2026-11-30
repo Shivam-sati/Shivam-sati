@@ -1,132 +1,91 @@
-# Hi, I'm Shiv 👋
+# 👋 Hi, I'm Shiv
 
-### Software Engineer | Backend & Systems
+### Software Engineer • Backend • Systems • Open Source
 
-I enjoy building backend systems and understanding what happens beneath the application layer — from APIs and databases to Linux, networking, containers, and system architecture.
-
-My primary development experience is with **Java and Python**, with a growing focus on **Linux, open-source software, and scalable backend systems**.
+I build backend software with **Java and Python**, and I'm interested in the systems underneath it — Linux, networking, APIs, databases, containers, and scalable software architecture.
 
 ---
 
-## 🔧 Technologies
+## 🛠️ Languages & Tools
 
-**Languages**
+<p align="left">
 
-Java · Python · C++ · JavaScript · SQL
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="45"/></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="45"/></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="45"/></a>
+<a href="https://www.javascript.com/"><img src="https://skillicons.dev/icons?i=javascript" height="45"/></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=typescript" height="45"/></a>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" height="45"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="45"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="45"/></a>
 
-**Backend**
+</p>
 
-Spring Boot · FastAPI · Flask · REST APIs · Authentication · Microservices
+<p align="left">
 
-**Databases**
+<a href="https://spring.io/"><img src="https://skillicons.dev/icons?i=spring" height="45"/></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://skillicons.dev/icons?i=fastapi" height="45"/></a>
+<a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="45"/></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="45"/></a>
+<a href="https://redis.io/"><img src="https://skillicons.dev/icons?i=redis" height="45"/></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="45"/></a>
+<a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" height="45"/></a>
 
-PostgreSQL · MongoDB · Redis
-
-**Systems & Infrastructure**
-
-Linux · Docker · Kubernetes · Git · CI/CD
-
-**Frontend**
-
-React · HTML · CSS
-
-**Build & Tooling**
-
-Maven · Gradle · GitHub
-
----
-
-## 🚀 What I'm Working On
-
-- Building maintainable backend services with **Java and Python**
-- Designing REST APIs and authentication flows
-- Working with **PostgreSQL and Redis**
-- Improving my understanding of **Linux systems and networking**
-- Exploring scalable system architecture and distributed systems
-- Writing cleaner, testable, and maintainable code
-- Learning from and contributing to **open-source software**
+</p>
 
 ---
 
-## 🧠 Currently Learning
+## 🔭 Currently
 
-**System Design**
-- Scalability and reliability
-- Caching
-- Distributed systems
-- Concurrency
-- Service communication
-
-**Linux & Systems**
-- Linux internals
-- Networking fundamentals
-- Processes and system resources
-- Containers and orchestration
-
-**Software Engineering**
-- Production-quality Python
-- Testing and observability
-- Clean architecture
-- Open-source development practices
+- Building backend services with **Java and Python**
+- Working with **REST APIs, PostgreSQL, Redis, and Docker**
+- Learning more about **Linux and systems engineering**
+- Exploring **system design and distributed systems**
+- Improving software quality through testing, automation, and clean architecture
+- Exploring and contributing to **open-source software**
 
 ---
 
-## ⚙️ Engineering Interests
+## 🌱 Areas of Interest
 
-I'm particularly interested in the boundary between **application software and the systems it runs on**.
-
-```text
-Application
-    ↓
-APIs & Services
-    ↓
-Databases & Caching
-    ↓
-Processes & Networking
-    ↓
-Operating System
-    ↓
-Infrastructure
-```
-
-I like understanding **why** systems are designed the way they are, where they can fail, and how they can be made more reliable.
+`Backend Engineering` · `Linux` · `Systems` · `Open Source` · `APIs` · `Distributed Systems` · `Developer Tools`
 
 ---
 
-## 🌱 Open Source
+## 🤝 Connect with me
 
-I'm interested in contributing to projects involving:
+<p align="left">
 
-- Linux and system software
-- Developer tooling
-- Backend infrastructure
-- APIs and distributed systems
-- Developer productivity
-- Open-source education
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-I learn best by **reading real code, understanding existing systems, fixing real problems, and contributing improvements upstream.**
+<a href="YOUR_GITHUB_URL">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivam-sati&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-sati&layout=compact&theme=transparent&hide_border=true" height="165"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shivam-sati&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivam-sati&layout=compact&theme=transparent&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shivam-sati&theme=transparent&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=Shivam-sati&theme=transparent&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in conversations around **backend engineering, Linux, open source, systems, and software architecture**.
-
 <p align="center">
-  <i>Build it. Understand it. Improve it.</i>
+  <i>Build • Understand • Improve</i>
 </p>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
